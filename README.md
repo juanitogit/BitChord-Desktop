@@ -10,11 +10,11 @@
 
 **A desktop music experience, refined.**
 
-**BitChord Desktop - Revived** is an independent, community-maintained continuation of the original BitChord desktop app. It brings together a polished interface, immersive playback, and desktop-first controls for Windows and Linux.
+**BitChord Desktop** is an independent Windows desktop build of the original BitChord app. It brings together a polished interface, immersive playback, and Windows-first controls.
 
 
-![Status](https://img.shields.io/badge/status-revival%20in%20progress-DAA520?style=flat-square)
-![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux-6677AA?style=flat-square)
+![Status](https://img.shields.io/badge/status-Windows%20build-2E8B57?style=flat-square)
+![Platform](https://img.shields.io/badge/platform-Windows%2011-6677AA?style=flat-square)
 [![GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-555555?style=flat-square)](LICENSE)
 
 [**Downloads**](#downloads) · [**Features**](#features) · [**Build**](#building-from-source) · [**Roadmap**](#roadmap) · [**Credits**](#credits--upstream)
@@ -38,17 +38,17 @@
 - **All Your Music, One Place** - Explore and stream through YouTube Music, access your Spotify library, discover new releases, and enjoy local music and offline downloads.
 - **Powerful Audio Features** - Fine-tune your listening experience with an equalizer, crossfade, experimental Automix, and advanced playback capabilities.
 - **Connected Listening** - Stay connected with Discord Rich Presence, Last.fm and ListenBrainz scrobbling, and integrated music services.
-- **Made for Desktop** - Designed for Windows and Linux with native media controls, customizable interface options, and keyboard shortcuts like `Ctrl+K` for Quick Search and `Ctrl+/` for the shortcut guide.
+- **Made for Windows** - Designed for Windows 11 with native media controls, customizable interface options, and keyboard shortcuts like `Ctrl+K` for Quick Search and `Ctrl+/` for the shortcut guide.
 </div>
 
 <div align="center">
 
 <h2><a id="download"></a>Download</h2>
 
-<a href="https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases" target="_blank" rel="noopener noreferrer"><img src="https://github.com/Bntagaaa/BitChord-Desktop-Revived/blob/main/yeyyeyyyyeyey-Artboard-1.svg" alt="Download for Android" height="55"/></a>
-<a href="https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases" target="_blank" rel="noopener noreferrer"><img src="https://github.com/Bntagaaa/BitChord-Desktop-Revived/blob/main/yeyyeyyyyeyey-Artboard-1-copy.svg" alt="Download for Android" height="55"/></a>
+<a href="https://github.com/juanitogit/BitChord-Desktop/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://github.com/juanitogit/BitChord-Desktop/blob/main/yeyyeyyyyeyey-Artboard-1.svg" alt="Download for Windows" height="55"/></a>
+<a href="https://github.com/juanitogit/BitChord-Desktop/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://github.com/juanitogit/BitChord-Desktop/blob/main/yeyyeyyyyeyey-Artboard-1-copy.svg" alt="Download for Windows" height="55"/></a>
 
-**Note:** If you're looking for the Android APK, please download it from the [original BitChord repository](https://github.com/kushagrasinghx/BitChord/releases). This fork is focused on the desktop experience.
+**Note:** This fork currently provides the Windows 11 desktop build only. The original Android APK is available in the [original BitChord repository](https://github.com/kushagrasinghx/BitChord/releases).
 
 
 </div>
@@ -62,16 +62,10 @@
 
 **Requirements:** Java 21 and Git.
 
-Windows (PowerShell):
+Windows 11 (PowerShell):
 
 ```powershell
 .\gradlew.bat :desktopApp:run
-```
-
-Linux:
-
-```bash
-./gradlew :desktopApp:run
 ```
 
 </div>
@@ -87,21 +81,21 @@ Linux:
 
 Special thanks to **[@kushagrasinghx](https://github.com/kushagrasinghx)**, the original creator of [BitChord](https://github.com/kushagrasinghx/BitChord), and all upstream contributors for building the foundation that made this project possible.
 
-BitChord Desktop — Revived preserves the original project's core architecture while introducing desktop-focused improvements, the Visual Astra interface, and additional features for Windows and Linux.
+BitChord Desktop preserves the original project's core architecture while introducing desktop-focused improvements, the Visual Astra interface, and additional features for Windows 11.
 
 ### Acknowledgements
 
 We would also like to recognize the following projects and their contributors:
 
 - **[BitChord](https://github.com/kushagrasinghx/BitChord)** — The original open-source project providing the core playback engine, music integrations, and application architecture.
-- **[BitChord-PC-Continued](https://github.com/jackychan4891/BitChord-PC-Continued)** — Maintained by [@jackychan4891](https://github.com/jackychan4891) and its contributors. Portions of its Apple Music artist-motion implementation, including artwork metadata handling, HLS video selection, and playback improvements, have been adapted for Revived. See [PR #71](https://github.com/Bntagaaa/BitChord-Desktop-Revived/pull/71).
+- **[BitChord-PC-Continued](https://github.com/jackychan4891/BitChord-PC-Continued)** — Maintained by [@jackychan4891](https://github.com/jackychan4891) and its contributors. Portions of its Apple Music artist-motion implementation, including artwork metadata handling, HLS video selection, and playback improvements, have been adapted for this Windows build.
 - **The open-source community** — Everyone who contributes code, reports issues, tests builds, or helps improve the project.
 
 We sincerely appreciate the work and dedication of all developers whose contributions continue to make BitChord better.
 
 ### License
 
-BitChord Desktop — Revived is distributed under the **[GNU General Public License v3.0](https://github.com/Bntagaaa/BitChord-Desktop-Revived/blob/main/LICENSE)**.
+BitChord Desktop is distributed under the **[GNU General Public License v3.0](https://github.com/juanitogit/BitChord-Desktop/blob/main/LICENSE)**.
 
 This project builds upon GPL-licensed source code from the original BitChord repository and compatible community forks. Original copyright notices and applicable license terms remain in effect.
 
@@ -111,6 +105,6 @@ Third-party libraries, fonts, artwork, and other assets may be subject to their 
 
 ### Disclaimer
 
-BitChord Desktop — Revived is an **unofficial, independent community project**. It is not maintained, sponsored, or endorsed by the original BitChord developers or other referenced community forks.
+BitChord Desktop is an **unofficial, independent community project**. It is not maintained, sponsored, or endorsed by the original BitChord developers or other referenced community forks.
 
 This project is not affiliated with or endorsed by **YouTube, Google, Spotify, Apple**, or their respective subsidiaries. All trademarks and service names belong to their respective owners.
